@@ -1,2 +1,2 @@
-# jeremiah-s-technical-school-of-enhineers
+# jeremiah-s-technical-school-of-engineers
 This is a technical that mainly focusses on improving learning and reducing work done by teachers as they undertake their duties. It has strong security with login and registrations forms fully functioning. 
